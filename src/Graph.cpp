@@ -1,7 +1,7 @@
 #include "Graph.h"
 
-void Graph::addVertex(int id, std::string location){
-    vertices.push_back({id, location});
+void Graph::addVertex(int id, std::string location, double lat, double lng){
+    vertices.push_back({id, location, lat, lng});
     adj.push_back({});                      // grow adj with vertices
 }
 

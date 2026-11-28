@@ -7,6 +7,8 @@
 struct Vertex {
     int id;
     std::string location; // e.g., "Library"
+    double lat;           // latitude
+    double lng;           // longitude
 };
 
 struct Edge {
@@ -24,7 +26,7 @@ public:
     // adj[i] is the list of all Edges that start at vertex i
     std::vector<std::vector<Edge>> adj;
 
-    void addVertex(int id, std::string location);
+    void addVertex(int id, std::string location, double lat, double lng);
     void addEdge(int from, int to, int weight);
 };
 
