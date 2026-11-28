@@ -9,15 +9,15 @@ The goal of this project is to demonstrate how different search algorithms and d
 ## Implementation Plan
 
 ### Phase 1: Core Data Structures
-- [ ] *Binary Min-Heap*: Implement a priority queue supporting `insert` and `extractMin` operations to power Dijkstra's and A* algorithms.
+- [x] *Binary Min-Heap*: Implement a priority queue supporting `insert` and `extractMin` operations to power Dijkstra's and A* algorithms.
 - [x] *Weighted Graph*: Create a graph representation where:
     - *Vertices*: Represent intersections or key campus locations.
     - *Edges*: Represent paths with weights corresponding to measured walking time (seconds).
 
 ### Phase 2: Search Algorithms
-- [ ] *Breadth-First Search (BFS)*: Implement as a baseline to find the path with the fewest edges.
-- [ ] *Dijkstra's Algorithm*: Implement to find the absolute shortest path based on walking time.
-- [ ] *A\* Search*: Implement using a geographic heuristic (Euclidean distance) to optimize the search process.
+- [x] *Breadth-First Search (BFS)*: Implement as a baseline to find the path with the fewest edges.
+- [x] *Dijkstra's Algorithm*: Implement to find the absolute shortest path based on walking time.
+- [x] *A\* Search*: Implement using a geographic heuristic (Euclidean distance) to optimize the search process.
 
 ### Phase 3: Data & Visualization
 - [ ] *Campus Data Integration*: Build a dataset of URI campus locations and measured walking times.
