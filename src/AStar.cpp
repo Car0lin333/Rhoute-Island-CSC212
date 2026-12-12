@@ -62,6 +62,7 @@ AStarResult aStar(Graph graph, int start, int end){
 
     AStarResult result;
     result.verticesExplored = explored;
+    result.heapOps = pq.operations;
 
     // rebuild path by walking backwards through parent[]
     if(visited[end]){

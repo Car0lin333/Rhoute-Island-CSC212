@@ -1,11 +1,13 @@
 #include "MinHeap.h"
 
 void MinHeap::insert(int vertexId, int cost){
+    operations++;
     heap.push_back({vertexId, cost});
     bubbleUp(heap.size() - 1);
 }
 
 HeapNode MinHeap::extractMin(){
+    operations++;
     HeapNode min = heap[0];
 
     // move last element to the top then fix the heap
@@ -21,6 +23,10 @@ HeapNode MinHeap::extractMin(){
 
 bool MinHeap::isEmpty(){
     return heap.empty();
+}
+
+void MinHeap::resetOps(){
+    operations = 0;
 }
 
 void MinHeap::bubbleUp(int index){

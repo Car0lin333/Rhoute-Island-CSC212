@@ -8,7 +8,9 @@ BFSResult bfs(Graph graph, int start, int end){
     std::vector<int> parent(numVertices, -1);       // to rebuild the path later
 
     std::queue<int> q;
+    int queueOps = 0;
     q.push(start);
+    queueOps++;
     visited[start] = true;
 
     int explored = 0;
@@ -16,6 +18,7 @@ BFSResult bfs(Graph graph, int start, int end){
     while(!q.empty()){
         int current = q.front();
         q.pop();
+        queueOps++;
         explored++;
 
         // found it, stop looking
@@ -29,6 +32,7 @@ BFSResult bfs(Graph graph, int start, int end){
                 visited[edge.to] = true;
                 parent[edge.to] = current;
                 q.push(edge.to);
+                queueOps++;
             }
         }
     }
@@ -70,5 +74,6 @@ BFSResult bfs(Graph graph, int start, int end){
         result.totalTime = -1;
     }
 
+    result.queueOps = queueOps;
     return result;
 }

@@ -47,6 +47,7 @@ DijkstraResult dijkstra(Graph graph, int start, int end){
 
     DijkstraResult result;
     result.verticesExplored = explored;
+    result.heapOps = pq.operations;
 
     // rebuild path by walking backwards through parent[]
     if(visited[end]){
