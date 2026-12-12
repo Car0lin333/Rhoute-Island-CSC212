@@ -1,0 +1,35 @@
+Location 1		                    Location 2		                    Time (min:sec)	Total Seconds
+Hope Commons		                Library		                        1:49.38	        109.38
+Hope Commons		                White Hall		                    4:14.19	        254.19
+Hope Commons		                Fascitelli Gym		                0:42.44	        42.44
+Hope Commons		                Butterfield Dining Hall		        3:16.26	        196.26
+Hope Commons		                Health Services		                1:29.58	        89.58
+Hope Commons		                Memorial Union		                3:04.45	        184.45
+Butterfield Dining Hall		        Health Services		                2:07.02	        127.02
+Butterfield Dining Hall		        Memorial Union		                4:07.65	        247.65
+Butterfield Dining Hall		        Gym		                            3:37.36	        217.36
+Fascitelli Gym		                Health Services		                1:54.64	        114.64
+Fascitelli Gym		                White Hall		                    3:56.53	        236.53
+Keaney Lot		                    Butterfield Dining Hall		        5:05.52	        305.52
+Library		                        Quad		                        0:45.39	        45.39
+Library		                        Chaffee		                        2:50.28	        170.28
+Library		                        Fascitelli Engineering Building		2:44.83	        164.83
+Library		                        Memorial Union		                3:10.65	        190.65
+Quad		                        Memorial Union		                2:00.38	        120.38
+Quad		                        Fine Arts Center		            2:38.86	        158.86
+Quad		                        Emporium		                    2:44.91	        164.91
+Quad		                        Fascitelli Engineering Building		1:20.30	        80.3
+Quad		                        Chaffee		                        2:50.66	        170.66
+Health Services		                Fascitelli Gym		                1:58.19	        118.19
+Health Services		                Butterfield Dining Hall		        2:04.76	        124.76
+Fine Arts Center		            Emporium		                    3:15.54	        195.54
+Fine Arts Center		            Fascitelli Engineering Building		2:04.97	        124.97
+CBLS		                        Chaffee		                        0:56.73	        56.73
+CBLS		                        Fascitelli Engineering Building		2:32.83	        152.83
+CBLS		                        Library		                        3:02.42	        182.42
+CBLS		                        Quad		                        4:35.74	        275.74
+Chaffee		                        Fascitelli Engineering Building		1:17.84	        77.84
+Chaffee		                        Memorial Union		                5:33.11	        333.11
+White Hall		                    Chaffee		                        2:24.77	        144.77
+White Hall		                    Library		                        5:07.74	        307.74
+Fascitelli Engineering Building		Emporium		                    4:40.80	        280.8
