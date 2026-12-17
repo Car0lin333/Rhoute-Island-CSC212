@@ -6,30 +6,12 @@ A route-finding application for the University of Rhode Island campus that compa
 
 The goal of this project is to demonstrate how different search algorithms and data structures (specifically a binary min-heap) affect the performance and accuracy of finding the shortest path in a weighted road network.
 
-## Implementation Plan
+## Running the code
 
-### Phase 1: Core Data Structures
-- [x] *Binary Min-Heap*: Implement a priority queue supporting `insert` and `extractMin` operations to power Dijkstra's and A* algorithms.
-- [x] *Weighted Graph*: Create a graph representation where:
-    - *Vertices*: Represent intersections or key campus locations.
-    - *Edges*: Represent paths with weights corresponding to measured walking time (seconds).
+```
+./test1.sh
+```
 
-### Phase 2: Search Algorithms
-- [x] *Breadth-First Search (BFS)*: Implement as a baseline to find the path with the fewest edges.
-- [x] *Dijkstra's Algorithm*: Implement to find the absolute shortest path based on walking time.
-- [x] *A\* Search*: Implement using a geographic heuristic (Euclidean distance) to optimize the search process.
+Will compile and run the test program and write results to `benchmark.csv`.
 
-### Phase 3: Data & Visualization
-- [x] *Campus Data Integration*: Build a dataset of URI campus locations and measured walking times.
-- [ ] *Graphical Representation*: Develop a visualization to display the campus map and the paths calculated by the algorithms.
-
-### Phase 4: Evaluation & Benchmarking
-- [x] *Performance Metrics*: Implement tracking for:
-    - Search execution time.
-    - Total route walking time.
-    - Number of vertices explored.
-    - Number of heap/queue operations.
-- [x] *Analysis*: Plot execution time against graph size and compare algorithm efficiency.
-
-## Evaluation Plan
-We will compare BFS, Dijkstra's, and A* on identical road-network data and start-end location sets to measure correctness and computational efficiency.
+`src/main.cpp` contains the test network and queries.
