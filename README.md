@@ -15,3 +15,9 @@ The goal of this project is to demonstrate how different search algorithms and d
 Will compile and run the test program and write results to `benchmark.csv`.
 
 `src/main.cpp` contains the test network and queries.
+
+```
+./unit_tests.sh
+```
+
+Will run the unit tests.
