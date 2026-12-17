@@ -4,15 +4,16 @@
 #include <climits>
 
 // estimates walking time between two points using straight-line distance
-// assumes ~1.4 m/s walking speed (average person)
+// uses a conservative speed so the heuristic stays admissible (never overestimates)
 double heuristic(Vertex a, Vertex b){
     // rough conversion: 1 degree lat ~ 111000m, 1 degree lng ~ 85000m at this latitude
     double dx = (a.lng - b.lng) * 85000; // calculates horizontal distance in meters
     double dy = (a.lat - b.lat) * 111000; // calculates vertical distance in meters
     double meters = sqrt(dx * dx + dy * dy); // uses pythagorean theorem to find line distance
 
-
-    return meters / 1.4;  // time in seconds
+    // 3.5 m/s is a conservative overestimate of the fastest real walking speed observed
+    // in the edge data (~3.376 m/s), ensuring the heuristic never overestimates (admissible).
+    return meters / 3.5;  // time in seconds
 }
 
 AStarResult aStar(Graph graph, int start, int end){ //// takes in the graph, starting vertex, and destination vertex
