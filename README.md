@@ -20,16 +20,16 @@ The goal of this project is to demonstrate how different search algorithms and d
 - [x] *A\* Search*: Implement using a geographic heuristic (Euclidean distance) to optimize the search process.
 
 ### Phase 3: Data & Visualization
-- [ ] *Campus Data Integration*: Build a dataset of URI campus locations and measured walking times.
+- [x] *Campus Data Integration*: Build a dataset of URI campus locations and measured walking times.
 - [ ] *Graphical Representation*: Develop a visualization to display the campus map and the paths calculated by the algorithms.
 
 ### Phase 4: Evaluation & Benchmarking
-- [ ] *Performance Metrics*: Implement tracking for:
+- [x] *Performance Metrics*: Implement tracking for:
     - Search execution time.
     - Total route walking time.
     - Number of vertices explored.
     - Number of heap/queue operations.
-- [ ] *Analysis*: Plot execution time against graph size and compare algorithm efficiency.
+- [x] *Analysis*: Plot execution time against graph size and compare algorithm efficiency.
 
 ## Evaluation Plan
 We will compare BFS, Dijkstra's, and A* on identical road-network data and start-end location sets to measure correctness and computational efficiency.
