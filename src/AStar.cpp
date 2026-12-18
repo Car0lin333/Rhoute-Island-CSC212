@@ -11,8 +11,8 @@ double heuristic(Vertex a, Vertex b){
     double dy = (a.lat - b.lat) * 111000; // calculates vertical distance in meters
     double meters = sqrt(dx * dx + dy * dy); // uses pythagorean theorem to find line distance
 
-    // 3.5 m/s is a conservative overestimate of the fastest real walking speed observed
-    // in the edge data (~3.376 m/s), ensuring the heuristic never overestimates (admissible).
+    // 3.5 m/s is an overestimate of the fastest real walking speed observed
+    // in the edge data (around 3.376 m/s), ensuring the heuristic does not overestimate.
     return meters / 3.5;  // time in seconds
 }
 
