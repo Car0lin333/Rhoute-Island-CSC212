@@ -68,7 +68,7 @@ AStarResult aStar(Graph graph, int start, int end){ //// takes in the graph, sta
 
     // rebuild path by walking backwards through parent[]
     if(visited[end]){ // checks if the destination was successfully reached
-        int current = end; // Starts rebuilding the path from the destination
+        int current = end; // starts rebuilding the path from the destination
         while(current != -1){ // continues until there are no more parent vertices
 
             result.path.push_back(current); // adds the current vertex to the path
